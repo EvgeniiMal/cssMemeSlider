@@ -1,0 +1,73 @@
+*,
+*::after,
+*::before {
+  padding: unset;
+  margin: unset;
+  box-sizing: border-box;
+}
+.main {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.slider-container {
+  padding-top: 2em;
+  width: 80%;
+  height: 76%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgb(87, 87, 87);
+  overflow: hidden;
+}
+.slider {
+  height: 80%;
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  flex: 0 0 100%;
+}
+.slide img {
+  height: 100%;
+  width: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.control {
+  display: none;
+}
+
+#slide-1:checked ~ .slider {
+  transform: translateX(0%);
+}
+#slide-2:checked ~ .slider {
+  transform: translateX(-100%);
+}
+#slide-3:checked ~ .slider {
+  transform: translateX(-200%);
+}
+#slide-4:checked ~ .slider {
+  transform: translateX(-300%);
+}
+
+.controls {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+}
+
+.dot {
+  width: 1.5em;
+  height: 1.5em;
+  background-color: blue;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+
+.control-label: {
+  background-color: aliceblue;
+}
