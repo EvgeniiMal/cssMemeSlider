@@ -12,17 +12,15 @@
   align-items: center;
 }
 .slider-container {
-  padding-top: 2em;
-  width: 80%;
-  height: 76%;
+  padding-top: 1em;
+  width: 60%;
   display: flex;
   align-items: center;
   flex-direction: column;
-  background-color: rgb(87, 87, 87);
   overflow: hidden;
 }
 .slider {
-  height: 80%;
+  height: 100%;
   display: flex;
   transition: transform 0.5s ease;
 }
@@ -41,6 +39,52 @@
   display: none;
 }
 
+.dot {
+  width: 1.5em;
+  height: 1.5em;
+  background-color: blue;
+  border: 0.3em solid blue;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.dot:hover,
+.dot:focus {
+  background-color: aliceblue;
+}
+
+.control-label: {
+  background-color: aliceblue;
+}
+
+.bottom-container {
+  padding-top: 1em;
+  width: 100%;
+  display: flex;
+}
+
+.controls {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 1em;
+}
+
+.caption-slider-container {
+  width: 50%;
+  display: flex;
+  overflow: hidden;
+}
+
+.caption-slider {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.caption {
+    flex: 0 0 100%;
+}
+
 #slide-1:checked ~ .slider {
   transform: translateX(0%);
 }
@@ -53,21 +97,18 @@
 #slide-4:checked ~ .slider {
   transform: translateX(-300%);
 }
-
-.controls {
-  display: flex;
-  flex-direction: row;
-  gap: 1em;
+#slide-1:checked ~ 
+.bottom-container .caption-slider {
+  transform: translate(0);
 }
-
-.dot {
-  width: 1.5em;
-  height: 1.5em;
-  background-color: blue;
-  border: 1px solid black;
-  border-radius: 50%;
+#slide-2:checked ~ .bottom-container .caption-slider {
+  transform: translate(-100%);
 }
-
-.control-label: {
-  background-color: aliceblue;
+#slide-3:checked ~ 
+.bottom-container .caption-slider {
+  transform: translate(-200%);
+}
+#slide-4:checked ~ 
+.bottom-container .caption-slider {
+  transform: translate(-300%);
 }
