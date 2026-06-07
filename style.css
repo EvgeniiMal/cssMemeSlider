@@ -1,0 +1,144 @@
+*,
+*::after,
+*::before {
+  padding: unset;
+  margin: unset;
+  box-sizing: border-box;
+}
+.main {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.content-wrapper {
+  width: 80vw;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(48, 48, 48);
+}
+.slider-container {
+  padding-top: 1em;
+  width: 60%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  overflow: hidden;
+  color: aliceblue;
+  font-size: clamp(14px, 1vw, 20px);
+}
+.slider {
+  height: 100%;
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  flex: 0 0 100%;
+}
+.slide img {
+  height: 100%;
+  width: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.control {
+  display: none;
+}
+.control-label {
+  display: block;
+
+.dot {
+  width: 1.5em;
+  height: 1.5em;
+  background-color: blue;
+  border: 0.3em solid blue;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.dot:hover,
+.dot:focus {
+  background-color: aliceblue;
+}
+.control-label:hover {
+
+.control-label: {
+  background-color: aliceblue;
+}
+.bottom-container {
+  padding-top: 1em;
+  width: 100%;
+  display: flex;
+}
+
+.controls {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 1em;
+}
+
+.caption-slider-container {
+  width: 50%;
+  display: flex;
+  overflow: hidden;
+}
+
+.caption-slider {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.caption {
+    flex: 0 0 100%;
+}
+#slide-2:checked ~ .slider,
+#slide-2:checked ~ 
+.bottom-container .caption-slider  {
+
+#slide-1:checked ~ .slider {
+  transform: translateX(0%);
+}
+#slide-2:checked ~ .slider {
+  transform: translateX(-100%);
+}
+#slide-3:checked ~ .slider {
+  transform: translateX(-200%);
+}
+#slide-4:checked ~ .slider {
+  transform: translateX(-300%);
+}
+#slide-1:checked ~ 
+.bottom-container .caption-slider {
+  transform: translate(0);
+}
+#slide-2:checked ~ .bottom-container .caption-slider {
+  transform: translate(-100%);
+}
+#slide-3:checked ~ 
+.bottom-container .caption-slider {
+  transform: translate(-200%);
+}
+#slide-4:checked ~ 
+.bottom-container .caption-slider {
+  transform: translate(-300%);
+}
+
+@media screen and (max-width: 680px) {
+    .bottom-container {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1vh;
+    }
+    .caption-slider {
+      width: 100%;
+    }
+    .controls {
+      justify-content: center;
+    }
+}
